@@ -1,0 +1,15 @@
+input:checked ~ img {
+  /* 1. mất khỏi giao diện */
+  /* display: none; */
+
+  /* 2. mất khỏi giao diện, nhưng vẫn còn vị trí  */
+  /* visibility: hidden; */
+
+  /* 3. làm mờ, và k tương tác thì thêm thằng visibility: hidden;  */
+  opacity: 50%;
+  visibility: hidden;
+}
+
+img {
+  transition: 1.5s;
+}
